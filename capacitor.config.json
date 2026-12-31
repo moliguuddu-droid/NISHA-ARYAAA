@@ -1,0 +1,8 @@
+{
+  "appId": "com.nisha.aryaaa",
+  "appName": "NISHA ARYAAA",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
